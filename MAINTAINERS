@@ -2923,6 +2923,13 @@ F: include/hw/display/vga.h
 F: include/hw/display/bochs-vbe.h
 F: docs/specs/standard-vga.rst
 
+NVIDIA G80 probe
+M: Mihai NADAS <mihai@nadas.ro>
+S: Maintained
+F: hw/display/g80-probe*.c
+F: include/hw/display/g80-probe.h
+F: tests/qtest/g80-probe-test.c
+
 ramfb
 M: Gerd Hoffmann <kraxel@redhat.com>
 S: Maintained
